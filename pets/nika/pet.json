@@ -1,0 +1,155 @@
+{
+  "id": "nika",
+  "displayName": "Nika",
+  "description": "A chibi rubber pirate pet with straw hat energy, Gear Five white-hair poses, and a comically full meat-belly reaction.",
+  "spritesheetPath": "spritesheet.webp",
+  "spritesheetWidth": 1536,
+  "spritesheetHeight": 1872,
+  "author": "community",
+  "animations": {
+    "idle": {
+      "row": 0,
+      "frameWidth": 256,
+      "frameHeight": 208,
+      "frameCount": 5,
+      "startCol": 0,
+      "frameDurationMs": 450,
+      "loop": true,
+      "framePaths": [
+        "frames/idle/00.png",
+        "frames/idle/01.png",
+        "frames/idle/02.png",
+        "frames/idle/03.png",
+        "frames/idle/04.png"
+      ]
+    },
+    "walk": {
+      "row": 1,
+      "frameWidth": 256,
+      "frameHeight": 208,
+      "frameCount": 6,
+      "startCol": 0,
+      "frameDurationMs": 120,
+      "loop": true,
+      "framePaths": [
+        "frames/walk/00.png",
+        "frames/walk/01.png",
+        "frames/walk/02.png",
+        "frames/walk/03.png",
+        "frames/walk/04.png",
+        "frames/walk/05.png"
+      ]
+    },
+    "run": {
+      "row": 2,
+      "frameWidth": 256,
+      "frameHeight": 208,
+      "frameCount": 6,
+      "startCol": 0,
+      "frameDurationMs": 90,
+      "loop": true,
+      "framePaths": [
+        "frames/run/00.png",
+        "frames/run/01.png",
+        "frames/run/02.png",
+        "frames/run/03.png",
+        "frames/run/04.png",
+        "frames/run/05.png"
+      ]
+    },
+    "wave": {
+      "row": 3,
+      "frameWidth": 256,
+      "frameHeight": 208,
+      "frameCount": 3,
+      "startCol": 0,
+      "frameDurationMs": 220,
+      "loop": true,
+      "framePaths": [
+        "frames/wave/00.png",
+        "frames/wave/01.png",
+        "frames/wave/02.png"
+      ]
+    },
+    "special": {
+      "row": 4,
+      "frameWidth": 256,
+      "frameHeight": 208,
+      "frameCount": 4,
+      "startCol": 0,
+      "frameDurationMs": 130,
+      "loop": true,
+      "framePaths": [
+        "frames/special/00.png",
+        "frames/special/01.png",
+        "frames/special/02.png",
+        "frames/special/03.png"
+      ]
+    },
+    "sick": {
+      "row": 5,
+      "frameWidth": 256,
+      "frameHeight": 208,
+      "frameCount": 6,
+      "startCol": 0,
+      "frameDurationMs": 280,
+      "loop": true,
+      "framePaths": [
+        "frames/sick/00.png",
+        "frames/sick/01.png",
+        "frames/sick/02.png",
+        "frames/sick/03.png",
+        "frames/sick/04.png",
+        "frames/sick/05.png"
+      ]
+    },
+    "eat": {
+      "row": 6,
+      "frameWidth": 256,
+      "frameHeight": 208,
+      "frameCount": 5,
+      "startCol": 0,
+      "frameDurationMs": 200,
+      "loop": false,
+      "framePaths": [
+        "frames/eat/00.png",
+        "frames/eat/01.png",
+        "frames/eat/02.png",
+        "frames/eat/03.png",
+        "frames/eat/04.png"
+      ]
+    },
+    "happy": {
+      "row": 7,
+      "frameWidth": 256,
+      "frameHeight": 208,
+      "frameCount": 5,
+      "startCol": 0,
+      "frameDurationMs": 110,
+      "loop": true,
+      "framePaths": [
+        "frames/happy/00.png",
+        "frames/happy/01.png",
+        "frames/happy/02.png",
+        "frames/happy/03.png",
+        "frames/happy/04.png"
+      ]
+    },
+    "sad": {
+      "row": 8,
+      "frameWidth": 256,
+      "frameHeight": 208,
+      "frameCount": 5,
+      "startCol": 0,
+      "frameDurationMs": 500,
+      "loop": true,
+      "framePaths": [
+        "frames/sad/00.png",
+        "frames/sad/01.png",
+        "frames/sad/02.png",
+        "frames/sad/03.png",
+        "frames/sad/04.png"
+      ]
+    }
+  }
+}

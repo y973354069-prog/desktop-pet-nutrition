@@ -1,0 +1,322 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+}
+
+.panel {
+  width: 100%;
+  height: 100%;
+  background: rgba(28, 30, 38, 0.92);
+  backdrop-filter: blur(18px);
+  border-radius: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  color: #f0f0f5;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+}
+
+.panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  flex-shrink: 0;
+}
+
+.panel-title {
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.panel-tabs {
+  display: flex;
+  gap: 4px;
+  padding: 8px 12px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  flex-shrink: 0;
+}
+
+.tab-btn {
+  flex: 1;
+  padding: 6px 8px;
+  border-radius: 8px;
+  border: none;
+  background: transparent;
+  color: rgba(240, 240, 245, 0.6);
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.tab-btn.active {
+  background: rgba(255, 255, 255, 0.12);
+  color: #fff;
+}
+
+.tab-btn:hover:not(.active) {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.panel-body {
+  flex: 1;
+  overflow-y: auto;
+  padding: 14px 16px;
+}
+
+.panel-body::-webkit-scrollbar {
+  width: 6px;
+}
+.panel-body::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 3px;
+}
+
+.icon-btn {
+  background: transparent;
+  border: none;
+  color: rgba(240, 240, 245, 0.7);
+  cursor: pointer;
+  font-size: 14px;
+  padding: 4px 6px;
+  border-radius: 6px;
+}
+.icon-btn:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+
+.btn {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.btn-primary {
+  background: linear-gradient(135deg, #6c8cff, #7b6cff);
+  color: #fff;
+}
+.btn-primary:hover {
+  filter: brightness(1.08);
+}
+.btn-primary:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.btn-secondary {
+  background: rgba(255, 255, 255, 0.08);
+  color: #eee;
+}
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.14);
+}
+.btn-danger {
+  background: rgba(255, 90, 90, 0.15);
+  color: #ff8080;
+}
+.btn-danger:hover {
+  background: rgba(255, 90, 90, 0.25);
+}
+
+.form-group {
+  margin-bottom: 12px;
+}
+.form-label {
+  font-size: 12px;
+  color: rgba(240, 240, 245, 0.65);
+  margin-bottom: 6px;
+  display: block;
+}
+.form-input, .form-select {
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.06);
+  color: #fff;
+  font-size: 13px;
+  outline: none;
+}
+.form-input:focus, .form-select:focus {
+  border-color: #7b6cff;
+}
+.form-input::placeholder {
+  color: rgba(255,255,255,0.35);
+}
+
+.option-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+.option-card {
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: rgba(255, 255, 255, 0.05);
+  cursor: pointer;
+  font-size: 12px;
+  text-align: center;
+  transition: all 0.15s;
+}
+.option-card.selected {
+  border-color: #7b6cff;
+  background: rgba(123, 108, 255, 0.2);
+}
+.option-card:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.nutrient-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+.nutrient-icon {
+  font-size: 16px;
+  width: 22px;
+  text-align: center;
+}
+.nutrient-info {
+  flex: 1;
+  min-width: 0;
+}
+.nutrient-name-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  margin-bottom: 4px;
+}
+.nutrient-name {
+  color: #eee;
+}
+.nutrient-value {
+  color: rgba(240, 240, 245, 0.6);
+}
+.nutrient-bar-track {
+  width: 100%;
+  height: 6px;
+  border-radius: 3px;
+  background: rgba(255, 255, 255, 0.08);
+  overflow: hidden;
+  position: relative;
+}
+.nutrient-bar-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.3s;
+}
+.status-badge {
+  font-size: 10px;
+  padding: 1px 6px;
+  border-radius: 8px;
+  white-space: nowrap;
+}
+.status-low { background: rgba(255, 183, 3, 0.2); color: #ffb703; }
+.status-good { background: rgba(56, 176, 0, 0.2); color: #6bd94f; }
+.status-ideal { background: rgba(66, 200, 255, 0.2); color: #6fd8ff; }
+.status-high { background: rgba(255, 90, 90, 0.2); color: #ff8080; }
+
+.food-search-result {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12px;
+}
+.food-search-result:hover {
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.meal-type-row {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+.meal-type-chip {
+  flex: 1;
+  padding: 6px;
+  text-align: center;
+  border-radius: 8px;
+  font-size: 12px;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid transparent;
+}
+.meal-type-chip.selected {
+  border-color: #7b6cff;
+  background: rgba(123, 108, 255, 0.2);
+}
+
+.log-entry {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.05);
+  font-size: 12px;
+}
+
+.empty-hint {
+  text-align: center;
+  color: rgba(255,255,255,0.4);
+  font-size: 12px;
+  padding: 24px 0;
+}
+
+.pet-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.08);
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+.pet-card.active {
+  border-color: #7b6cff;
+  background: rgba(123, 108, 255, 0.15);
+}
+.pet-thumb {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background-size: cover;
+  background-position: center;
+  background-color: rgba(255,255,255,0.08);
+  flex-shrink: 0;
+}
+.pet-meta {
+  flex: 1;
+  min-width: 0;
+}
+.pet-name {
+  font-size: 12px;
+  font-weight: 600;
+}
+.pet-sub {
+  font-size: 10px;
+  color: rgba(255,255,255,0.5);
+}
